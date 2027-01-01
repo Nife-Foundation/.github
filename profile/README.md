@@ -5,8 +5,8 @@
 <br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nife-Foundation/.github/HEAD/assets/nife-lockup-dark.png">
-  <img alt="Nife" src="https://raw.githubusercontent.com/Nife-Foundation/.github/HEAD/assets/nife-lockup-light.png" width="340">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nife-Foundation/.github/HEAD/nife-lockup-dark.png">
+  <img alt="Nife" src="https://raw.githubusercontent.com/Nife-Foundation/.github/HEAD/nife-lockup-light.png" width="340">
 </picture>
 
 <h3>Nife Foundation</h3>
