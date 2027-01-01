@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://nife-foundation.github.io/nife-website/"><img alt="Website" src="https://img.shields.io/badge/Website-1e1e2e?style=for-the-badge&logo=githubpages&logoColor=cdd6f4"></a> <a href="https://nife-foundation.github.io/nife-website/docs/index.html" target="_blank"><img alt="Docs" src="https://img.shields.io/badge/Docs-29ABE0?style=for-the-badge&logo=readthedocs&logoColor=white"></a> <a href="https://github.com/Nife-Foundation?tab=repositories"><img alt="Repos" src="https://img.shields.io/badge/Repos-313244?style=for-the-badge&logo=github&logoColor=cdd6f4"></a>
+<a href="https://nife-foundation.github.io/nife-website/"><img alt="Website" src="https://img.shields.io/badge/Website-1e1e2e?style=for-the-badge&logo=githubpages&logoColor=cdd6f4"></a> <a href="https://nife-foundation.github.io/nife-website/docs/index.html"><img alt="Docs" src="https://img.shields.io/badge/Docs-29ABE0?style=for-the-badge&logo=readthedocs&logoColor=white"></a> <a href="https://github.com/Nife-Foundation?tab=repositories"><img alt="Repos" src="https://img.shields.io/badge/Repos-313244?style=for-the-badge&logo=github&logoColor=cdd6f4"></a>
 
 <br><br>
 
