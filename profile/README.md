@@ -34,7 +34,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Nife-Foundation/arc-nife">Nife Language Support Plugin for Arc Editor by TibeDev</a></h3>
+      <h3><a href="https://github.com/Nife-Foundation/arc-nife">Nife Plugin for Arc Editor by TibeDev</a></h3>
       <p>Highlighting, IntelliSense, build and debugging in the Arc Editor.</p>
       <a href="https://github.com/Nife-Foundation/arc-nife"><img alt="code" src="https://img.shields.io/badge/code-313244?style=flat-square&logo=git&logoColor=cdd6f4"></a>
       <img alt="stars" src="https://img.shields.io/github/stars/Nife-Foundation/arc-nife?style=flat-square&color=f9e2af&logo=github&logoColor=1e1e2e">
