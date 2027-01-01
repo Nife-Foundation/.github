@@ -46,20 +46,6 @@
       <img alt="stars" src="https://img.shields.io/github/stars/Nife-Foundation/nife-website?style=flat-square&color=f9e2af&logo=github&logoColor=1e1e2e">
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Nife-Foundation/nife-packages">nife-packages</a></h3>
-      <p>Signed APT, DNF and pacman repositories.</p>
-      <a href="https://github.com/Nife-Foundation/nife-packages"><img alt="code" src="https://img.shields.io/badge/code-313244?style=flat-square&logo=git&logoColor=cdd6f4"></a>
-      <img alt="stars" src="https://img.shields.io/github/stars/Nife-Foundation/nife-packages?style=flat-square&color=f9e2af&logo=github&logoColor=1e1e2e">
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Nife-Foundation/homebrew-nife">Homebrew and Scoop</a></h3>
-      <p>Install Nife with your favorite package manager.</p>
-      <a href="https://github.com/Nife-Foundation/homebrew-nife"><img alt="homebrew" src="https://img.shields.io/badge/homebrew-313244?style=flat-square&logo=homebrew&logoColor=cdd6f4"></a>
-      <a href="https://github.com/Nife-Foundation/scoop-nife"><img alt="scoop" src="https://img.shields.io/badge/scoop-313244?style=flat-square&logo=git&logoColor=cdd6f4"></a>
-    </td>
-  </tr>
 </table>
 
 <div align="center">
