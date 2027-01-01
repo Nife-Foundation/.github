@@ -17,14 +17,14 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Nife-Foundation/nife">nife</a></h3>
+      <h3><a href="https://github.com/Nife-Foundation/nife">Nife Programming Language</a></h3>
       <p>The language, native x86-64 compiler and libraries.</p>
       <a href="https://github.com/Nife-Foundation/nife"><img alt="code" src="https://img.shields.io/badge/code-313244?style=flat-square&logo=git&logoColor=cdd6f4"></a>
       <a href="https://nife-foundation.github.io/nife-website/docs/index.html"><img alt="docs" src="https://img.shields.io/badge/docs-313244?style=flat-square&logo=readthedocs&logoColor=cdd6f4"></a>
       <img alt="stars" src="https://img.shields.io/github/stars/Nife-Foundation/nife?style=flat-square&color=f9e2af&logo=github&logoColor=1e1e2e">
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Nife-Foundation/nife-installation-manager">Installation Manager</a></h3>
+      <h3><a href="https://github.com/Nife-Foundation/nife-installation-manager">Nife Installation Manager</a></h3>
       <p>Install, update, repair and remove Nife from a desktop app.</p>
       <a href="https://github.com/Nife-Foundation/nife-installation-manager"><img alt="code" src="https://img.shields.io/badge/code-313244?style=flat-square&logo=git&logoColor=cdd6f4"></a>
       <a href="https://nife-foundation.github.io/nife-website/manager.html"><img alt="download" src="https://img.shields.io/badge/download-313244?style=flat-square&logo=github&logoColor=cdd6f4"></a>
@@ -33,13 +33,13 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Nife-Foundation/arc-nife">arc-nife</a></h3>
+      <h3><a href="https://github.com/Nife-Foundation/arc-nife">Arc Editor by TibeDev Nife Plugin</a></h3>
       <p>Highlighting, IntelliSense, build and debugging in the Arc editor.</p>
       <a href="https://github.com/Nife-Foundation/arc-nife"><img alt="code" src="https://img.shields.io/badge/code-313244?style=flat-square&logo=git&logoColor=cdd6f4"></a>
       <img alt="stars" src="https://img.shields.io/github/stars/Nife-Foundation/arc-nife?style=flat-square&color=f9e2af&logo=github&logoColor=1e1e2e">
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Nife-Foundation/nife-website">nife-website</a></h3>
+      <h3><a href="https://github.com/Nife-Foundation/nife-website">Nife Website</a></h3>
       <p>The home of our website and documentation.</p>
       <a href="https://github.com/Nife-Foundation/nife-website"><img alt="code" src="https://img.shields.io/badge/code-313244?style=flat-square&logo=git&logoColor=cdd6f4"></a>
       <a href="https://nife-foundation.github.io/nife-website/"><img alt="visit" src="https://img.shields.io/badge/visit-313244?style=flat-square&logo=githubpages&logoColor=cdd6f4"></a>
