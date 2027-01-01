@@ -9,7 +9,6 @@
   <img alt="Nife" src="https://raw.githubusercontent.com/Nife-Foundation/.github/HEAD/nife-lockup-light.png" width="340">
 </picture>
 
-<h3>Nife Foundation</h3>
 <p>Building a compact systems programming language and the tools around it.</p>
 
 </div>
